@@ -1,0 +1,14 @@
+[
+  {
+    "api_key1":"sk-13e70ece488948b2a5cb4194b1f2e082",
+    "LLM_API_ENDPOINT1":"https://api.deepseek.com"
+  },
+  {
+    "api_key2":"gpustack_1167a1638cfb582c_3d1efaa019295ab091d7f68794b92228",
+    "LLM_API_ENDPOINT2":"http://39.106.153.140:13080/v1"
+  },
+  {
+    "api_key3":"sk-6rWmaM2WeiYZQgus4tzdzo3nGCMW815B5YERh3t9EkAjMe1M",
+    "LLM_API_ENDPOINT3":"http://139.196.74.236:3000/v1"
+  }
+]
